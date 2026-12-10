@@ -1,4 +1,4 @@
-# Bronchoalveolar lavage multi-omics identifies immune signatures associated with infection and lung disease progression in rheumatoid arthritis
+# Bronchoalveolar lavage multi-omics identifies immune signatures associated with infection and lung function decline in rheumatoid arthritis
 
 Analysis code accompanying the article by **Fukui, Hosogaya et al.** (Arthritis & Rheumatology).
 
@@ -13,7 +13,7 @@ The study addresses:
 1. the features distinguishing the RA lung from sarcoidosis (descriptive comparison),
 2. subsequent respiratory infection within RA (6 of 24 patients; median follow-up
    5.1 years; Cox model with profile-likelihood CI),
-3. decline in pulmonary function, the main progression measure (change in %FVC
+3. decline in pulmonary function, the main longitudinal measure (change in %FVC
    between the test nearest to BAL and the test nearest to the follow-up CT,
    n = 22). The CT measure (change in total opacity = GMM ground-glass opacity +
    consolidation + dense tissue) is exploratory.
@@ -22,8 +22,8 @@ Key findings (Results of the Abstract): Compared with sarcoidosis, the RA lung w
 distinguished mainly by the BAL CD4+ T cell composition, with a smaller Th17.1
 (CCR6+CXCR3+) proportion. Patients who later developed respiratory infection had a
 lower BAL Th17.1 proportion, and lower expression of oxidative phosphorylation genes
-and of the surfactant-related genes *SFTPB* and *ETV5* (BAL Th17.1 area under the
-curve 0.87, 95% confidence interval 0.59–1.00). A lower BAL Th17.1 count was
+and surfactant-related genes *SFTPB* and *ETV5* (BAL Th17.1 area under the
+curve 0.87, 95% confidence interval 0.59–1.00, optimism-corrected 0.70). A lower BAL Th17.1 count was
 associated with a greater decline in %FVC (ρ = 0.60), whereas blood Th17.1 cells
 were not. No baseline marker was associated with the CT-quantified change. Neither
 BAL Th17.1 association survived false discovery rate correction.

@@ -90,6 +90,7 @@ Rscript scripts/06_common_panel_screens.R
 Rscript scripts/06b_Fig3b_all_variables.R                  # Source Data of Figure 3b (all variables)
 Rscript scripts/07_pulmonary_function_panels.R
 Rscript scripts/08_sensitivity_AUC_stability_Firth.R
+Rscript scripts/08f_selection_inclusive_optimism.R
 Rscript scripts/08b_followup_and_Cox.R
 Rscript scripts/08e_RA_vs_sarcoidosis_screen_serum.R      # input of 08c
 Rscript scripts/08c_SD2_effect_sizes.R
@@ -144,6 +145,7 @@ Tables are written to `<ART_DIR>/tables/n31/`, panels to `<ART_DIR>/figures/n31/
 | Suppl. Table 7 | partial Spearman correlations of the BAL Th17.1 count | `10` | `supp_tables/ST7_partial_correlations.csv` |
 | Suppl. Table 8 | CT measures and pulmonary function | `13` | `ST8/ST8_CT_vs_PFT.csv` |
 | Results (no table) | AUC stability and permutation P of the BAL Th17.1 proportion; follow-up and Cox model | `08`, `08b` | `sensitivity/AUC_stability.csv`, `sensitivity/AUC_permutation_two_sided.csv` |
+| Results (no table) | optimism-corrected AUC of the BAL Th17.1 proportion with the marker selection repeated within each bootstrap resample | `08f` | `sensitivity/AUC_selection_inclusive_optimism.csv` |
 | Results (no table) | SFTPB/ETV5 adjusted for the BAL differential count (DESeq2) | `03` | `DEG_Infection_adjusted_BAL_differential.csv` |
 | Results (no table) | OXPHOS GSVA score adjusted for the BAL differential count | `08` | `sensitivity/OXPHOS_adjusted_for_BAL_differential.csv` |
 | Results (no table) | BAL microbiome composition by infection (Bray–Curtis PERMANOVA, OTU rule of Supplementary Data 4); Shannon index | `16`; `06` | `PERMANOVA_microbiome_infection_RA24.csv`; `common_panel/infection_panel.csv` |

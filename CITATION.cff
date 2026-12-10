@@ -1,12 +1,12 @@
 cff-version: 1.2.0
 title: >
   Bronchoalveolar lavage multi-omics identifies immune signatures associated with
-  infection and lung disease progression in rheumatoid arthritis
+  infection and lung function decline in rheumatoid arthritis
 message: >
   If you use this software, please cite both the manuscript and this software.
 type: software
-version: "1.2.0"
-date-released: "2026-11-03"
+version: "1.3.0"
+date-released: "2026-12-11"
 authors:
   - family-names: Fukui
     given-names: Shoichi
@@ -58,7 +58,7 @@ preferred-citation:
   type: article
   title: >
     Bronchoalveolar lavage multi-omics identifies immune signatures associated with
-    infection and lung disease progression in rheumatoid arthritis
+    infection and lung function decline in rheumatoid arthritis
   authors:
     - family-names: Fukui
       given-names: Shoichi
